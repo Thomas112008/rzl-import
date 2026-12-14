@@ -1,0 +1,10 @@
+datum;konto;gegenkonto;seite;betrag;steuersatz;steuerart;belegkreis;belegnummer;text;text2;fremdbelegnummer;uid;kostenstelle
+2026-01-05;7200;33001;S;250,00;20;VST;ER;E001;Baumarkt, Material Reparatur;;R-2026-0815;;
+2026-01-08;5000;33002;S;1000,00;20;IG;ER;E002;Lieferant/DE, Handelsware;;DE-4711;DE123456788;
+2026-01-10;7540;33003;S;20,00;20;RC;ER;E003;Hosting/US, Monatsgebühr;;INV-123;;
+2026-01-12;7200;33001;H;25,00;20;VST;ER;E004;Baumarkt, Gutschrift Retoure;;R-2026-0901;;
+2026-01-15;4000;20000;H;800,00;20;UST;AR;A001;Kunde Beispiel, Leistung 20 %;;;;
+2026-01-15;4010;20000;H;200,00;10;UST;AR;A001;Kunde Beispiel, Leistung 10 %;;;;
+2026-01-20;33001;2800;S;300,00;0;;BK;1;Zahlung Baumarkt;;;;
+2026-01-22;20000;2800;H;1180,00;0;;BK;1;Zahlung Kunde Beispiel;;;;
+2026-01-31;7790;2800;S;12,50;0;;BK;1;Kontoführung 01/26;;;;

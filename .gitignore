@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+# never commit real bookings or import files
+*.csv
+!examples/*.csv
+*.xlsx
+*.pdf
+.env
